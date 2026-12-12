@@ -1,0 +1,745 @@
+PROJETO: Site Bruna
+GERADO EM: 12/12/2026 16:43:20
+============================================================
+
+[PASTA] ./
+  - .gitignore (0.1 KB)
+  - data.js (25.1 KB)
+  - estrutura_projeto.txt (46.6 KB)
+  - index.html (31.9 KB)
+  - nava-showcase.js (8.3 KB)
+  - organizar_portifolio.py (8.6 KB)
+  - orientar.py (1.7 KB)
+  - props.js (2.3 KB)
+  - recortar_props.py (9.1 KB)
+  - script.js (26.3 KB)
+  - styles.css (34.8 KB)
+  - trabalhos.js (3.1 KB)
+  [PASTA] Projetos para o Portfolio/
+    [PASTA] Diagramação_/
+      - Cartilha Incontinência Urinária.pdf (7723.8 KB)
+      - Cartilha Organização Medicamentos.pdf (6325.0 KB)
+      - Cartilha Sono do Idoso.pdf (13701.5 KB)
+      - Cartilha Águas Saborizadas.pdf (15686.5 KB)
+      - Controle de Glicemia.pdf (594.7 KB)
+      - Diário da Bexiga.pdf (595.7 KB)
+      - MRPA.pdf (586.0 KB)
+    [PASTA] Go Mídia/
+      [PASTA] Backdrop/
+        - Auren-2026_Backdrop_Ventos-da-Alegria V3.jpg (2004.3 KB)
+        - Mockup Backdrop Ventos da Alegria V2.png (6978.3 KB)
+      [PASTA] Banners e Outdoors/
+        - CBA 2027_Banner Cipamin 2027_1.jpg (7325.1 KB)
+        - CBA 2027_Banner Cipamin 2027_2.jpg (3728.4 KB)
+        - CBA 2027_Banner Cipamin 2027_3.jpg (3197.6 KB)
+      [PASTA] Cartazzes/
+      [PASTA] Conceitos Aprovados/
+        - Auren Energia_2026_Banner VIA SOLIDÁRIA_90x120cm V2.jpg (12834.7 KB)
+        - CBA 2026_19 anos sem acidentes PC_EMKT.png (2854.1 KB)
+        - Outdoor Miraí_CBA 2026.jpg (21729.1 KB)
+        - Outdor-Poços-de-Caldas_90x30cm_(Escala-de-10_)CBA-2026.jpg (2540.5 KB)
+      [PASTA] Diagramação/
+        - CBA_Mineração Miraí_Guia de Bolso Parada de Manutenção.pdf (5300.3 KB)
+        - CBA_Mineração Poços_Guia de Bolso Parada de Manutenção.pdf (5311.4 KB)
+        - Cartilha Vícios Álcool e Drogas.pdf (998.1 KB)
+        - GUIA DIVERSIDADE, EQUIDADE & INCLUSÃO.pdf (49716.6 KB)
+        - Liderança_Cartilha Vícios Álcool e Drogas.pdf (783.5 KB)
+      [PASTA] Eventos/
+        [PASTA] Interfreight/
+          - Backdrop Circular Instagramável_1,80m (Escala Reduzida em 50_)_V2.pdf (176342.8 KB)
+          - Backdrop Circular Instagramável_1,80m (Escala Reduzida em 50_)_V2.png (16029.7 KB)
+          - Cardápio Parte Externa(1).pdf (69911.0 KB)
+          - Cardápio Parte Externa.pdf (69911.0 KB)
+          - Cardápio Parte Externa.png (9187.7 KB)
+          - Cardápio Parte Interna.pdf (70530.2 KB)
+          - Cardápio Parte Interna.png (8982.0 KB)
+          - Carta de Drinks V2.png (6639.0 KB)
+          - Carta de Drinks.pdf (48191.1 KB)
+          - Frase 1.png (25669.7 KB)
+          - Frase 2.png (25668.9 KB)
+          - Frase 3.png (25699.5 KB)
+          - Frase 4.png (25646.8 KB)
+          - Frase 5.png (25667.2 KB)
+          - Lona Linha do Tempo Parede 2 (Escala reduzida em 50_).png (38981.4 KB)
+          - MOCKUP_TELÃO.png (5763.8 KB)
+          - Mockup Linha do Tempo.png (2032.5 KB)
+          - Mockup Painel 12 telas.png (2371.3 KB)
+          - Mockup Portal de Entrada_V2.png (1905.1 KB)
+          - Portal de Entrada 30 anos_V2.jpg (102861.2 KB)
+    [PASTA] Social Media/
+      [PASTA] Social Media - Avelon Marketing/
+        - Avelon-Marketing_Posts-Novembro_01.png (597.7 KB)
+        - Avelon-Marketing_Posts-Novembro_02.png (849.0 KB)
+        - Avelon-Marketing_Posts-Novembro_03.png (522.9 KB)
+        - Avelon-Marketing_Posts-Novembro_04.png (1371.5 KB)
+        - Avelon-Marketing_Posts-Novembro_05.png (725.3 KB)
+        - Odisseia.png (1842.2 KB)
+        - Posts-Setembro_01.png (527.9 KB)
+        - Posts-Setembro_02.png (437.5 KB)
+        - Posts-Setembro_03.png (774.1 KB)
+        - Posts-Setembro_04.png (414.5 KB)
+        - Posts-Setembro_05.png (554.6 KB)
+        - Posts-Setembro_06.png (1838.4 KB)
+        - Posts-Setembro_07.png (962.4 KB)
+        - Posts-Setembro_08.png (744.0 KB)
+        - Posts-Setembro_09.png (218.4 KB)
+        - Posts-Setembro_10.png (696.9 KB)
+        - Posts-Setembro_11.png (865.9 KB)
+        - Posts-Setembro_12.png (915.6 KB)
+        - Posts-Setembro_13.png (828.2 KB)
+      [PASTA] Social Media - Avelon Med/
+        - Avelon-Med_Posts-Novembro_01.png (1085.5 KB)
+        - Avelon-Med_Posts-Novembro_02.png (699.0 KB)
+        - Avelon-Med_Posts-Novembro_03.png (1018.9 KB)
+        - Avelon-Med_Posts-Novembro_04.png (666.9 KB)
+        - Avelon-Med_Posts-Novembro_05.png (1435.5 KB)
+        - Avelon-Med_Posts-Novembro_06.png (1258.3 KB)
+        - Destaca-se.png (1361.5 KB)
+        - POST-XADREZ_03.jpg (177.8 KB)
+      [PASTA] Social Media - Dr Thales/
+        [PASTA] Carrosseis/
+          [PASTA] 1/
+            - Carrossel-Diagnóstico-Precoce_01.png (758.9 KB)
+            - Carrossel-Diagnóstico-Precoce_02.png (503.0 KB)
+            - Carrossel-Diagnóstico-Precoce_03.png (321.3 KB)
+          [PASTA] 2/
+            - Primeiro-Carrossel-Dr-Thales_01.jpg (139.1 KB)
+            - Primeiro-Carrossel-Dr-Thales_02.jpg (122.8 KB)
+            - Primeiro-Carrossel-Dr-Thales_03.jpg (155.0 KB)
+            - Primeiro-Carrossel-Dr-Thales_04.jpg (111.3 KB)
+            - Primeiro-Carrossel-Dr-Thales_05.jpg (96.5 KB)
+            - Primeiro-Carrossel-Dr-Thales_06.jpg (171.5 KB)
+            - Primeiro-Carrossel-Dr-Thales_07.jpg (120.3 KB)
+            - Primeiro-Carrossel-Dr-Thales_08.jpg (149.9 KB)
+            - Primeiro-Carrossel-Dr-Thales_09.jpg (120.1 KB)
+        [PASTA] Posts/
+          - Post 19 Cancer de Mama.png (1679.4 KB)
+          - Post Copa.png (739.1 KB)
+          - Post Dia Mundial da Sepse.png (374.3 KB)
+          - Post Dia dos Avós.png (2107.2 KB)
+          - Post Dia dos Pais.png (2006.7 KB)
+          - Post Mito Verdade Mama.png (949.4 KB)
+          - Post Noticia.png (1135.1 KB)
+          - Post Seguranca do Paciente.png (1657.0 KB)
+        [PASTA] Stories/
+          - Story Centro Cuidar Texto Completo V1.png (2006.8 KB)
+          - Story Centro Cuidar Texto Completo V2.png (1469.4 KB)
+          - Story Dia de Funcionamento V3.2.png (1759.7 KB)
+          - Story Duvida de Paciente.png (1889.6 KB)
+          - Story Julho Verde.png (178.6 KB)
+          - Story Liv Coworking Texto Completo V1.png (2001.8 KB)
+          - Story Oncologia.png (1522.3 KB)
+      [PASTA] Social Media - Dra Nathalia/
+        [PASTA] Carrosseis/
+          [PASTA] 1/
+      [PASTA] Social Media - Sorvetes Viking/
+        [PASTA] Posts/
+          - Viking-Sorvetes_Novembro_01.png (1146.8 KB)
+          - Viking-Sorvetes_Novembro_02.png (748.4 KB)
+          - Viking-Sorvetes_Novembro_03.png (931.3 KB)
+          - Viking-Sorvetes_Novembro_04.png (981.3 KB)
+          - Viking-Sorvetes_Novembro_05.png (819.6 KB)
+          - Viking-Sorvetes_Novembro_06.png (1094.2 KB)
+          - Viking-Sorvetes_Novembro_07.png (983.4 KB)
+          - Viking-Sorvetes_Novembro_08.png (978.5 KB)
+          - Viking-Sorvetes_Novembro_09.png (812.1 KB)
+          - Viking-Sorvetes_Novembro_10.png (912.2 KB)
+          - Viking-Sorvetes_Outubro_01.png (1007.3 KB)
+          - Viking-Sorvetes_Outubro_02.png (592.0 KB)
+          - Viking-Sorvetes_Outubro_03.png (797.9 KB)
+          - Viking-Sorvetes_Outubro_04.png (891.2 KB)
+          - Viking-Sorvetes_Outubro_05.png (770.2 KB)
+          - Viking-Sorvetes_Outubro_06.png (1041.5 KB)
+          - Viking-Sorvetes_Outubro_07.png (847.6 KB)
+          - Viking-Sorvetes_Outubro_08.png (949.8 KB)
+        [PASTA] Stories/
+          - Story Cardápio Picolés.png (1442.1 KB)
+          - Story Cardápio Sorvetes.png (1442.0 KB)
+          - Story Estamos no Ifood.png (1681.0 KB)
+  [PASTA] assets/
+    - bruna-biscuit.png (5870.4 KB)
+    - bruna-hero.jpg (181.9 KB)
+    - bruna-sobre.jpg (152.8 KB)
+    - bruna-sobreeee.jpg (2705.5 KB)
+    - hero-bg.jpg (1872.9 KB)
+    - moldura-biscuit.png (4492.3 KB)
+    - textura-jornal.jpg (2374.4 KB)
+    - textura-papel-algodao.jpg (2044.3 KB)
+    [PASTA] charms/
+      - coelho-01.png (4528.0 KB)
+      - coelho-02.png (4987.7 KB)
+    [PASTA] pdfs/
+      - Nava 17.pdf (7515.4 KB)
+      - Nava 18.pdf (30202.4 KB)
+      - Nava 19.pdf (39960.4 KB)
+      - cartilha-aguas-saborizadas.pdf (15686.5 KB)
+      - cartilha-incontinencia-urinaria.pdf (7723.8 KB)
+      - cartilha-organizacao-medicamentos.pdf (6325.0 KB)
+      - cartilha-sono-do-idoso.pdf (13701.5 KB)
+      - cartilha-vicios-alcool-e-drogas.pdf (998.1 KB)
+      - cba_mineracao-mirai_guia-de-bolso-parada-de-manutencao.pdf (5300.3 KB)
+      - cba_mineracao-pocos_guia-de-bolso-parada-de-manutencao.pdf (5311.4 KB)
+      - controle-de-glicemia.pdf (594.7 KB)
+      - diario-da-bexiga.pdf (595.7 KB)
+      - extrair_nava.py (5.5 KB)
+      - guia-diversidade-equidade-inclusao.pdf (49716.6 KB)
+      - lideranca_cartilha-vicios-alcool-e-drogas.pdf (783.5 KB)
+      - mrpa.pdf (586.0 KB)
+    [PASTA] props/
+      - biscuit-tablet.png (4289.1 KB)
+      - charms-biscuit-01-05.png (405.9 KB)
+      - charms-biscuit-02-02.png (522.1 KB)
+      - charms-biscuit-02-03.png (452.3 KB)
+      - charms-biscuit-02-04.png (549.7 KB)
+      - charms-biscuit-03-01.png (488.8 KB)
+      - charms-biscuit-03-02.png (442.1 KB)
+      - charms-biscuit-03-03.png (319.4 KB)
+      - charms-biscuit-03-04.png (493.7 KB)
+      - charms-biscuit-estrelas-detalhes-01.png (178.3 KB)
+      - charms-biscuit-estrelas-detalhes-02.png (173.8 KB)
+      - charms-biscuit-estrelas-detalhes-03.png (178.0 KB)
+      - charms-biscuit-estrelas-detalhes-04.png (426.7 KB)
+      - charms-biscuit-estrelas-detalhes-05.png (180.8 KB)
+      - charms-biscuit-estrelas-detalhes-06.png (186.7 KB)
+      - charms-biscuit-imas-lacinhos-01.png (516.9 KB)
+      - charms-biscuit-imas-lacinhos-02.png (370.3 KB)
+      - charms-biscuit-imas-lacinhos-03.png (320.3 KB)
+      - charms-biscuit-imas-lacinhos-04.png (364.0 KB)
+      - charms-biscuit-imas-lacinhos-05.png (498.5 KB)
+      - charms-biscuit-imas-lacinhos-06.png (230.5 KB)
+      - clips-fitas-clipe-01.png (319.6 KB)
+      - clips-fitas-clipe-02.png (1192.1 KB)
+      - clips-fitas-clipe-03.png (1075.1 KB)
+      - clips-fitas-clipe-04.png (812.1 KB)
+      - clips-fitas-clipe-05.png (752.6 KB)
+      - clips-fitas-clipe-06.png (453.9 KB)
+      - clips-fitas-clipe-07.png (444.4 KB)
+      - dividers-papel-rasgado-01.png (2520.0 KB)
+      - ferramentas-biscuit-ferramentas-01.png (557.8 KB)
+      - ferramentas-biscuit-ferramentas-02.png (566.4 KB)
+      - ferramentas-biscuit-ferramentas-03.png (559.3 KB)
+      - ferramentas-biscuit-ferramentas-04.png (569.8 KB)
+      - sumario-biscuit-sumario-parte1-01.png (763.3 KB)
+      - sumario-biscuit-sumario-parte1-02.png (617.4 KB)
+      - sumario-biscuit-sumario-parte1-03.png (627.0 KB)
+      - sumario-biscuit-sumario-parte1-04.png (598.9 KB)
+      - sumario-biscuit-sumario-parte2-01.png (582.2 KB)
+      - sumario-biscuit-sumario-parte2-02.png (354.9 KB)
+      - sumario-biscuit-sumario-parte2-03.png (417.7 KB)
+      - sumario-biscuit-sumario-parte2-04.png (426.0 KB)
+    [PASTA] props brutos/
+      - biscuit-03.png (4003.9 KB)
+      - biscuit-estrelas-detalhes.png (3983.7 KB)
+      - biscuit-ferramentas.png (5169.7 KB)
+      - biscuit-imas-lacinhos.png (6944.4 KB)
+      - biscuit-sumario-parte1.png (4921.5 KB)
+      - biscuit-sumario-parte2.png (4258.5 KB)
+      - fitas-clipe.png (7522.3 KB)
+      - papel-rasgado.png (6833.4 KB)
+    [PASTA] trabalhos/
+      [PASTA] diagramacao/
+        - cartilha-aguas-saborizadas-capa.webp (65.1 KB)
+        - cartilha-incontinencia-urinaria-capa.webp (99.2 KB)
+        - cartilha-organizacao-medicamentos-capa.webp (96.1 KB)
+        - cartilha-sono-do-idoso-capa.webp (79.0 KB)
+        - cartilha-vicios-alcool-e-drogas-capa.webp (47.8 KB)
+        - cba_mineracao-mirai_guia-de-bolso-parada-de-manutencao-capa.webp (79.9 KB)
+        - cba_mineracao-pocos_guia-de-bolso-parada-de-manutencao-capa.webp (95.1 KB)
+        - controle-de-glicemia-capa.webp (129.9 KB)
+        - diario-da-bexiga-capa.webp (36.9 KB)
+        - guia-diversidade-equidade-inclusao-capa.webp (236.0 KB)
+        - lideranca_cartilha-vicios-alcool-e-drogas-capa.webp (54.1 KB)
+        - mrpa-capa.webp (86.0 KB)
+      [PASTA] go-midia/
+        - backdrop-auren-2026_backdrop_ventos-da-alegria-v3.webp (79.3 KB)
+        - backdrop-mockup-backdrop-ventos-da-alegria-v2.webp (70.3 KB)
+        - banners-e-outdoors-cba-2027_banner-cipamin-2027_1.webp (77.1 KB)
+        - banners-e-outdoors-cba-2027_banner-cipamin-2027_2.webp (87.7 KB)
+        - banners-e-outdoors-cba-2027_banner-cipamin-2027_3.webp (66.4 KB)
+        - conceitos-aprovados-auren-energia_2026_banner-via-solidaria_90x120cm-v2.webp (209.7 KB)
+        - conceitos-aprovados-cba-2026_19-anos-sem-acidentes-pc_emkt.webp (283.6 KB)
+        - conceitos-aprovados-outdoor-mirai_cba-2026.webp (113.0 KB)
+        - conceitos-aprovados-outdor-pocos-de-caldas_90x30cm_escala-de-10_cba-2026.webp (100.8 KB)
+        - eventos-interfreight-backdrop-circular-instagramavel_180m-escala-reduzida-em-50__v2.webp (225.7 KB)
+        - eventos-interfreight-cardapio-parte-externa.webp (305.2 KB)
+        - eventos-interfreight-cardapio-parte-interna.webp (521.8 KB)
+        - eventos-interfreight-carta-de-drinks-v2.webp (322.4 KB)
+        - eventos-interfreight-frase-1.webp (79.7 KB)
+        - eventos-interfreight-frase-2.webp (79.2 KB)
+        - eventos-interfreight-frase-3.webp (77.0 KB)
+        - eventos-interfreight-frase-4.webp (76.8 KB)
+        - eventos-interfreight-frase-5.webp (75.8 KB)
+        - eventos-interfreight-lona-linha-do-tempo-parede-2-escala-reduzida-em-50_.webp (223.4 KB)
+        - eventos-interfreight-mockup-linha-do-tempo.webp (120.6 KB)
+        - eventos-interfreight-mockup-painel-12-telas.webp (266.2 KB)
+        - eventos-interfreight-mockup-portal-de-entrada_v2.webp (142.5 KB)
+        - eventos-interfreight-mockup_telao.webp (100.2 KB)
+        - eventos-interfreight-portal-de-entrada-30-anos_v2.webp (76.1 KB)
+      [PASTA] nava-showcase/
+        - nava-17-p001.webp (310.6 KB)
+        - nava-17-p002.webp (53.8 KB)
+        - nava-17-p004.webp (45.9 KB)
+        - nava-17-p007.webp (22.7 KB)
+        - nava-17-p008.webp (57.2 KB)
+        - nava-17-p014.webp (86.5 KB)
+        - nava-17-p018.webp (88.9 KB)
+        - nava-17-p021.webp (100.4 KB)
+        - nava-17-p065.webp (58.8 KB)
+        - nava-17-p068.webp (97.0 KB)
+        - nava-17-p279.webp (55.3 KB)
+        - nava-17-p280.webp (34.5 KB)
+        - nava-18-p001.webp (35.0 KB)
+        - nava-18-p002.webp (12.9 KB)
+        - nava-18-p003.webp (44.9 KB)
+        - nava-18-p008.webp (27.5 KB)
+        - nava-18-p047.webp (52.4 KB)
+        - nava-18-p048.webp (45.0 KB)
+        - nava-18-p061.webp (122.8 KB)
+        - nava-18-p062.webp (127.8 KB)
+        - nava-18-p089.webp (92.8 KB)
+        - nava-18-p146.webp (122.5 KB)
+        - nava-18-p147.webp (145.2 KB)
+        - nava-18-p153.webp (134.8 KB)
+        - nava-19-p001.webp (47.6 KB)
+        - nava-19-p008.webp (46.1 KB)
+        - nava-19-p009.webp (71.2 KB)
+        - nava-19-p019.webp (116.2 KB)
+        - nava-19-p043.webp (114.8 KB)
+        - nava-19-p061.webp (113.9 KB)
+        - nava-19-p062.webp (125.7 KB)
+        - nava-19-p063.webp (122.3 KB)
+        - nava-19-p064.webp (119.2 KB)
+        - nava-19-p065.webp (124.8 KB)
+        - nava-19-p066.webp (117.1 KB)
+        - nava-19-p067.webp (122.0 KB)
+      [PASTA] social-media/
+        - social-media-avelon-marketing-avelon-marketing_posts-novembro_01.webp (106.2 KB)
+        - social-media-avelon-marketing-avelon-marketing_posts-novembro_02.webp (91.0 KB)
+        - social-media-avelon-marketing-avelon-marketing_posts-novembro_03.webp (103.6 KB)
+        - social-media-avelon-marketing-avelon-marketing_posts-novembro_04.webp (120.0 KB)
+        - social-media-avelon-marketing-avelon-marketing_posts-novembro_05.webp (66.9 KB)
+        - social-media-avelon-marketing-odisseia.webp (84.3 KB)
+        - social-media-avelon-marketing-posts-setembro_01.webp (72.6 KB)
+        - social-media-avelon-marketing-posts-setembro_02.webp (74.5 KB)
+        - social-media-avelon-marketing-posts-setembro_03.webp (97.5 KB)
+        - social-media-avelon-marketing-posts-setembro_04.webp (78.9 KB)
+        - social-media-avelon-marketing-posts-setembro_05.webp (77.1 KB)
+        - social-media-avelon-marketing-posts-setembro_06.webp (224.5 KB)
+        - social-media-avelon-marketing-posts-setembro_07.webp (81.6 KB)
+        - social-media-avelon-marketing-posts-setembro_08.webp (83.3 KB)
+        - social-media-avelon-marketing-posts-setembro_09.webp (57.0 KB)
+        - social-media-avelon-marketing-posts-setembro_10.webp (84.2 KB)
+        - social-media-avelon-marketing-posts-setembro_11.webp (114.7 KB)
+        - social-media-avelon-marketing-posts-setembro_12.webp (87.8 KB)
+        - social-media-avelon-marketing-posts-setembro_13.webp (101.4 KB)
+        - social-media-avelon-med-avelon-med_posts-novembro_01.webp (77.6 KB)
+        - social-media-avelon-med-avelon-med_posts-novembro_02.webp (73.6 KB)
+        - social-media-avelon-med-avelon-med_posts-novembro_03.webp (62.6 KB)
+        - social-media-avelon-med-avelon-med_posts-novembro_04.webp (70.6 KB)
+        - social-media-avelon-med-avelon-med_posts-novembro_05.webp (98.7 KB)
+        - social-media-avelon-med-avelon-med_posts-novembro_06.webp (104.8 KB)
+        - social-media-avelon-med-destaca-se.webp (125.3 KB)
+        - social-media-avelon-med-post-xadrez_03.webp (105.9 KB)
+        - social-media-dr-thales-carrosseis-1-carrossel-diagnostico-precoce_01.webp (57.7 KB)
+        - social-media-dr-thales-carrosseis-1-carrossel-diagnostico-precoce_02.webp (109.1 KB)
+        - social-media-dr-thales-carrosseis-1-carrossel-diagnostico-precoce_03.webp (64.1 KB)
+        - social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_01.webp (72.5 KB)
+        - social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_02.webp (62.8 KB)
+        - social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_03.webp (86.2 KB)
+        - social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_04.webp (52.5 KB)
+        - social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_05.webp (42.6 KB)
+        - social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_06.webp (94.3 KB)
+        - social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_07.webp (57.8 KB)
+        - social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_08.webp (78.9 KB)
+        - social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_09.webp (59.2 KB)
+        - social-media-dr-thales-posts-post-19-cancer-de-mama.webp (92.4 KB)
+        - social-media-dr-thales-posts-post-copa.webp (129.7 KB)
+        - social-media-dr-thales-posts-post-dia-dos-avos.webp (166.7 KB)
+        - social-media-dr-thales-posts-post-dia-dos-pais.webp (148.7 KB)
+        - social-media-dr-thales-posts-post-dia-mundial-da-sepse.webp (72.3 KB)
+        - social-media-dr-thales-posts-post-mito-verdade-mama.webp (82.6 KB)
+        - social-media-dr-thales-posts-post-noticia.webp (93.6 KB)
+        - social-media-dr-thales-posts-post-seguranca-do-paciente.webp (92.8 KB)
+        - social-media-dr-thales-stories-story-centro-cuidar-texto-completo-v1.webp (66.7 KB)
+        - social-media-dr-thales-stories-story-centro-cuidar-texto-completo-v2.webp (52.9 KB)
+        - social-media-dr-thales-stories-story-dia-de-funcionamento-v32.webp (83.9 KB)
+        - social-media-dr-thales-stories-story-duvida-de-paciente.webp (76.1 KB)
+        - social-media-dr-thales-stories-story-julho-verde.webp (59.5 KB)
+        - social-media-dr-thales-stories-story-liv-coworking-texto-completo-v1.webp (66.9 KB)
+        - social-media-dr-thales-stories-story-oncologia.webp (84.2 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_novembro_01.webp (152.8 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_novembro_02.webp (105.6 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_novembro_03.webp (106.8 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_novembro_04.webp (135.0 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_novembro_05.webp (97.4 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_novembro_06.webp (103.1 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_novembro_07.webp (110.5 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_novembro_08.webp (84.1 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_novembro_09.webp (87.7 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_novembro_10.webp (119.9 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_outubro_01.webp (146.6 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_outubro_02.webp (84.8 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_outubro_03.webp (128.2 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_outubro_04.webp (120.4 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_outubro_05.webp (97.9 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_outubro_06.webp (118.6 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_outubro_07.webp (100.9 KB)
+        - social-media-sorvetes-viking-posts-viking-sorvetes_outubro_08.webp (107.5 KB)
+        - social-media-sorvetes-viking-stories-story-cardapio-picoles.webp (122.7 KB)
+        - social-media-sorvetes-viking-stories-story-cardapio-sorvetes.webp (166.7 KB)
+        - social-media-sorvetes-viking-stories-story-estamos-no-ifood.webp (105.7 KB)
+
+============================================================
+CAMINHOS RELATIVOS PRONTOS PARA O CÓDIGO:
+============================================================
+
+.gitignore
+data.js
+estrutura_projeto.txt
+index.html
+nava-showcase.js
+organizar_portifolio.py
+orientar.py
+props.js
+recortar_props.py
+script.js
+styles.css
+trabalhos.js
+Projetos para o Portfolio/Diagramação_/Cartilha Incontinência Urinária.pdf
+Projetos para o Portfolio/Diagramação_/Cartilha Organização Medicamentos.pdf
+Projetos para o Portfolio/Diagramação_/Cartilha Sono do Idoso.pdf
+Projetos para o Portfolio/Diagramação_/Cartilha Águas Saborizadas.pdf
+Projetos para o Portfolio/Diagramação_/Controle de Glicemia.pdf
+Projetos para o Portfolio/Diagramação_/Diário da Bexiga.pdf
+Projetos para o Portfolio/Diagramação_/MRPA.pdf
+Projetos para o Portfolio/Go Mídia/Backdrop/Auren-2026_Backdrop_Ventos-da-Alegria V3.jpg
+Projetos para o Portfolio/Go Mídia/Backdrop/Mockup Backdrop Ventos da Alegria V2.png
+Projetos para o Portfolio/Go Mídia/Banners e Outdoors/CBA 2027_Banner Cipamin 2027_1.jpg
+Projetos para o Portfolio/Go Mídia/Banners e Outdoors/CBA 2027_Banner Cipamin 2027_2.jpg
+Projetos para o Portfolio/Go Mídia/Banners e Outdoors/CBA 2027_Banner Cipamin 2027_3.jpg
+Projetos para o Portfolio/Go Mídia/Conceitos Aprovados/Auren Energia_2026_Banner VIA SOLIDÁRIA_90x120cm V2.jpg
+Projetos para o Portfolio/Go Mídia/Conceitos Aprovados/CBA 2026_19 anos sem acidentes PC_EMKT.png
+Projetos para o Portfolio/Go Mídia/Conceitos Aprovados/Outdoor Miraí_CBA 2026.jpg
+Projetos para o Portfolio/Go Mídia/Conceitos Aprovados/Outdor-Poços-de-Caldas_90x30cm_(Escala-de-10_)CBA-2026.jpg
+Projetos para o Portfolio/Go Mídia/Diagramação/CBA_Mineração Miraí_Guia de Bolso Parada de Manutenção.pdf
+Projetos para o Portfolio/Go Mídia/Diagramação/CBA_Mineração Poços_Guia de Bolso Parada de Manutenção.pdf
+Projetos para o Portfolio/Go Mídia/Diagramação/Cartilha Vícios Álcool e Drogas.pdf
+Projetos para o Portfolio/Go Mídia/Diagramação/GUIA DIVERSIDADE, EQUIDADE & INCLUSÃO.pdf
+Projetos para o Portfolio/Go Mídia/Diagramação/Liderança_Cartilha Vícios Álcool e Drogas.pdf
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Backdrop Circular Instagramável_1,80m (Escala Reduzida em 50_)_V2.pdf
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Backdrop Circular Instagramável_1,80m (Escala Reduzida em 50_)_V2.png
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Cardápio Parte Externa(1).pdf
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Cardápio Parte Externa.pdf
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Cardápio Parte Externa.png
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Cardápio Parte Interna.pdf
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Cardápio Parte Interna.png
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Carta de Drinks V2.png
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Carta de Drinks.pdf
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Frase 1.png
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Frase 2.png
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Frase 3.png
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Frase 4.png
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Frase 5.png
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Lona Linha do Tempo Parede 2 (Escala reduzida em 50_).png
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/MOCKUP_TELÃO.png
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Mockup Linha do Tempo.png
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Mockup Painel 12 telas.png
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Mockup Portal de Entrada_V2.png
+Projetos para o Portfolio/Go Mídia/Eventos/Interfreight/Portal de Entrada 30 anos_V2.jpg
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Avelon-Marketing_Posts-Novembro_01.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Avelon-Marketing_Posts-Novembro_02.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Avelon-Marketing_Posts-Novembro_03.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Avelon-Marketing_Posts-Novembro_04.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Avelon-Marketing_Posts-Novembro_05.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Odisseia.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Posts-Setembro_01.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Posts-Setembro_02.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Posts-Setembro_03.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Posts-Setembro_04.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Posts-Setembro_05.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Posts-Setembro_06.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Posts-Setembro_07.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Posts-Setembro_08.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Posts-Setembro_09.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Posts-Setembro_10.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Posts-Setembro_11.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Posts-Setembro_12.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Marketing/Posts-Setembro_13.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Med/Avelon-Med_Posts-Novembro_01.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Med/Avelon-Med_Posts-Novembro_02.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Med/Avelon-Med_Posts-Novembro_03.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Med/Avelon-Med_Posts-Novembro_04.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Med/Avelon-Med_Posts-Novembro_05.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Med/Avelon-Med_Posts-Novembro_06.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Med/Destaca-se.png
+Projetos para o Portfolio/Social Media/Social Media - Avelon Med/POST-XADREZ_03.jpg
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Carrosseis/1/Carrossel-Diagnóstico-Precoce_01.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Carrosseis/1/Carrossel-Diagnóstico-Precoce_02.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Carrosseis/1/Carrossel-Diagnóstico-Precoce_03.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Carrosseis/2/Primeiro-Carrossel-Dr-Thales_01.jpg
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Carrosseis/2/Primeiro-Carrossel-Dr-Thales_02.jpg
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Carrosseis/2/Primeiro-Carrossel-Dr-Thales_03.jpg
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Carrosseis/2/Primeiro-Carrossel-Dr-Thales_04.jpg
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Carrosseis/2/Primeiro-Carrossel-Dr-Thales_05.jpg
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Carrosseis/2/Primeiro-Carrossel-Dr-Thales_06.jpg
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Carrosseis/2/Primeiro-Carrossel-Dr-Thales_07.jpg
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Carrosseis/2/Primeiro-Carrossel-Dr-Thales_08.jpg
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Carrosseis/2/Primeiro-Carrossel-Dr-Thales_09.jpg
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Posts/Post 19 Cancer de Mama.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Posts/Post Copa.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Posts/Post Dia Mundial da Sepse.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Posts/Post Dia dos Avós.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Posts/Post Dia dos Pais.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Posts/Post Mito Verdade Mama.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Posts/Post Noticia.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Posts/Post Seguranca do Paciente.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Stories/Story Centro Cuidar Texto Completo V1.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Stories/Story Centro Cuidar Texto Completo V2.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Stories/Story Dia de Funcionamento V3.2.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Stories/Story Duvida de Paciente.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Stories/Story Julho Verde.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Stories/Story Liv Coworking Texto Completo V1.png
+Projetos para o Portfolio/Social Media/Social Media - Dr Thales/Stories/Story Oncologia.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Novembro_01.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Novembro_02.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Novembro_03.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Novembro_04.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Novembro_05.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Novembro_06.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Novembro_07.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Novembro_08.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Novembro_09.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Novembro_10.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Outubro_01.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Outubro_02.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Outubro_03.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Outubro_04.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Outubro_05.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Outubro_06.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Outubro_07.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Posts/Viking-Sorvetes_Outubro_08.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Stories/Story Cardápio Picolés.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Stories/Story Cardápio Sorvetes.png
+Projetos para o Portfolio/Social Media/Social Media - Sorvetes Viking/Stories/Story Estamos no Ifood.png
+assets/bruna-biscuit.png
+assets/bruna-hero.jpg
+assets/bruna-sobre.jpg
+assets/bruna-sobreeee.jpg
+assets/hero-bg.jpg
+assets/moldura-biscuit.png
+assets/textura-jornal.jpg
+assets/textura-papel-algodao.jpg
+assets/charms/coelho-01.png
+assets/charms/coelho-02.png
+assets/pdfs/Nava 17.pdf
+assets/pdfs/Nava 18.pdf
+assets/pdfs/Nava 19.pdf
+assets/pdfs/cartilha-aguas-saborizadas.pdf
+assets/pdfs/cartilha-incontinencia-urinaria.pdf
+assets/pdfs/cartilha-organizacao-medicamentos.pdf
+assets/pdfs/cartilha-sono-do-idoso.pdf
+assets/pdfs/cartilha-vicios-alcool-e-drogas.pdf
+assets/pdfs/cba_mineracao-mirai_guia-de-bolso-parada-de-manutencao.pdf
+assets/pdfs/cba_mineracao-pocos_guia-de-bolso-parada-de-manutencao.pdf
+assets/pdfs/controle-de-glicemia.pdf
+assets/pdfs/diario-da-bexiga.pdf
+assets/pdfs/extrair_nava.py
+assets/pdfs/guia-diversidade-equidade-inclusao.pdf
+assets/pdfs/lideranca_cartilha-vicios-alcool-e-drogas.pdf
+assets/pdfs/mrpa.pdf
+assets/props/biscuit-tablet.png
+assets/props/charms-biscuit-01-05.png
+assets/props/charms-biscuit-02-02.png
+assets/props/charms-biscuit-02-03.png
+assets/props/charms-biscuit-02-04.png
+assets/props/charms-biscuit-03-01.png
+assets/props/charms-biscuit-03-02.png
+assets/props/charms-biscuit-03-03.png
+assets/props/charms-biscuit-03-04.png
+assets/props/charms-biscuit-estrelas-detalhes-01.png
+assets/props/charms-biscuit-estrelas-detalhes-02.png
+assets/props/charms-biscuit-estrelas-detalhes-03.png
+assets/props/charms-biscuit-estrelas-detalhes-04.png
+assets/props/charms-biscuit-estrelas-detalhes-05.png
+assets/props/charms-biscuit-estrelas-detalhes-06.png
+assets/props/charms-biscuit-imas-lacinhos-01.png
+assets/props/charms-biscuit-imas-lacinhos-02.png
+assets/props/charms-biscuit-imas-lacinhos-03.png
+assets/props/charms-biscuit-imas-lacinhos-04.png
+assets/props/charms-biscuit-imas-lacinhos-05.png
+assets/props/charms-biscuit-imas-lacinhos-06.png
+assets/props/clips-fitas-clipe-01.png
+assets/props/clips-fitas-clipe-02.png
+assets/props/clips-fitas-clipe-03.png
+assets/props/clips-fitas-clipe-04.png
+assets/props/clips-fitas-clipe-05.png
+assets/props/clips-fitas-clipe-06.png
+assets/props/clips-fitas-clipe-07.png
+assets/props/dividers-papel-rasgado-01.png
+assets/props/ferramentas-biscuit-ferramentas-01.png
+assets/props/ferramentas-biscuit-ferramentas-02.png
+assets/props/ferramentas-biscuit-ferramentas-03.png
+assets/props/ferramentas-biscuit-ferramentas-04.png
+assets/props/sumario-biscuit-sumario-parte1-01.png
+assets/props/sumario-biscuit-sumario-parte1-02.png
+assets/props/sumario-biscuit-sumario-parte1-03.png
+assets/props/sumario-biscuit-sumario-parte1-04.png
+assets/props/sumario-biscuit-sumario-parte2-01.png
+assets/props/sumario-biscuit-sumario-parte2-02.png
+assets/props/sumario-biscuit-sumario-parte2-03.png
+assets/props/sumario-biscuit-sumario-parte2-04.png
+assets/props brutos/biscuit-03.png
+assets/props brutos/biscuit-estrelas-detalhes.png
+assets/props brutos/biscuit-ferramentas.png
+assets/props brutos/biscuit-imas-lacinhos.png
+assets/props brutos/biscuit-sumario-parte1.png
+assets/props brutos/biscuit-sumario-parte2.png
+assets/props brutos/fitas-clipe.png
+assets/props brutos/papel-rasgado.png
+assets/trabalhos/diagramacao/cartilha-aguas-saborizadas-capa.webp
+assets/trabalhos/diagramacao/cartilha-incontinencia-urinaria-capa.webp
+assets/trabalhos/diagramacao/cartilha-organizacao-medicamentos-capa.webp
+assets/trabalhos/diagramacao/cartilha-sono-do-idoso-capa.webp
+assets/trabalhos/diagramacao/cartilha-vicios-alcool-e-drogas-capa.webp
+assets/trabalhos/diagramacao/cba_mineracao-mirai_guia-de-bolso-parada-de-manutencao-capa.webp
+assets/trabalhos/diagramacao/cba_mineracao-pocos_guia-de-bolso-parada-de-manutencao-capa.webp
+assets/trabalhos/diagramacao/controle-de-glicemia-capa.webp
+assets/trabalhos/diagramacao/diario-da-bexiga-capa.webp
+assets/trabalhos/diagramacao/guia-diversidade-equidade-inclusao-capa.webp
+assets/trabalhos/diagramacao/lideranca_cartilha-vicios-alcool-e-drogas-capa.webp
+assets/trabalhos/diagramacao/mrpa-capa.webp
+assets/trabalhos/go-midia/backdrop-auren-2026_backdrop_ventos-da-alegria-v3.webp
+assets/trabalhos/go-midia/backdrop-mockup-backdrop-ventos-da-alegria-v2.webp
+assets/trabalhos/go-midia/banners-e-outdoors-cba-2027_banner-cipamin-2027_1.webp
+assets/trabalhos/go-midia/banners-e-outdoors-cba-2027_banner-cipamin-2027_2.webp
+assets/trabalhos/go-midia/banners-e-outdoors-cba-2027_banner-cipamin-2027_3.webp
+assets/trabalhos/go-midia/conceitos-aprovados-auren-energia_2026_banner-via-solidaria_90x120cm-v2.webp
+assets/trabalhos/go-midia/conceitos-aprovados-cba-2026_19-anos-sem-acidentes-pc_emkt.webp
+assets/trabalhos/go-midia/conceitos-aprovados-outdoor-mirai_cba-2026.webp
+assets/trabalhos/go-midia/conceitos-aprovados-outdor-pocos-de-caldas_90x30cm_escala-de-10_cba-2026.webp
+assets/trabalhos/go-midia/eventos-interfreight-backdrop-circular-instagramavel_180m-escala-reduzida-em-50__v2.webp
+assets/trabalhos/go-midia/eventos-interfreight-cardapio-parte-externa.webp
+assets/trabalhos/go-midia/eventos-interfreight-cardapio-parte-interna.webp
+assets/trabalhos/go-midia/eventos-interfreight-carta-de-drinks-v2.webp
+assets/trabalhos/go-midia/eventos-interfreight-frase-1.webp
+assets/trabalhos/go-midia/eventos-interfreight-frase-2.webp
+assets/trabalhos/go-midia/eventos-interfreight-frase-3.webp
+assets/trabalhos/go-midia/eventos-interfreight-frase-4.webp
+assets/trabalhos/go-midia/eventos-interfreight-frase-5.webp
+assets/trabalhos/go-midia/eventos-interfreight-lona-linha-do-tempo-parede-2-escala-reduzida-em-50_.webp
+assets/trabalhos/go-midia/eventos-interfreight-mockup-linha-do-tempo.webp
+assets/trabalhos/go-midia/eventos-interfreight-mockup-painel-12-telas.webp
+assets/trabalhos/go-midia/eventos-interfreight-mockup-portal-de-entrada_v2.webp
+assets/trabalhos/go-midia/eventos-interfreight-mockup_telao.webp
+assets/trabalhos/go-midia/eventos-interfreight-portal-de-entrada-30-anos_v2.webp
+assets/trabalhos/nava-showcase/nava-17-p001.webp
+assets/trabalhos/nava-showcase/nava-17-p002.webp
+assets/trabalhos/nava-showcase/nava-17-p004.webp
+assets/trabalhos/nava-showcase/nava-17-p007.webp
+assets/trabalhos/nava-showcase/nava-17-p008.webp
+assets/trabalhos/nava-showcase/nava-17-p014.webp
+assets/trabalhos/nava-showcase/nava-17-p018.webp
+assets/trabalhos/nava-showcase/nava-17-p021.webp
+assets/trabalhos/nava-showcase/nava-17-p065.webp
+assets/trabalhos/nava-showcase/nava-17-p068.webp
+assets/trabalhos/nava-showcase/nava-17-p279.webp
+assets/trabalhos/nava-showcase/nava-17-p280.webp
+assets/trabalhos/nava-showcase/nava-18-p001.webp
+assets/trabalhos/nava-showcase/nava-18-p002.webp
+assets/trabalhos/nava-showcase/nava-18-p003.webp
+assets/trabalhos/nava-showcase/nava-18-p008.webp
+assets/trabalhos/nava-showcase/nava-18-p047.webp
+assets/trabalhos/nava-showcase/nava-18-p048.webp
+assets/trabalhos/nava-showcase/nava-18-p061.webp
+assets/trabalhos/nava-showcase/nava-18-p062.webp
+assets/trabalhos/nava-showcase/nava-18-p089.webp
+assets/trabalhos/nava-showcase/nava-18-p146.webp
+assets/trabalhos/nava-showcase/nava-18-p147.webp
+assets/trabalhos/nava-showcase/nava-18-p153.webp
+assets/trabalhos/nava-showcase/nava-19-p001.webp
+assets/trabalhos/nava-showcase/nava-19-p008.webp
+assets/trabalhos/nava-showcase/nava-19-p009.webp
+assets/trabalhos/nava-showcase/nava-19-p019.webp
+assets/trabalhos/nava-showcase/nava-19-p043.webp
+assets/trabalhos/nava-showcase/nava-19-p061.webp
+assets/trabalhos/nava-showcase/nava-19-p062.webp
+assets/trabalhos/nava-showcase/nava-19-p063.webp
+assets/trabalhos/nava-showcase/nava-19-p064.webp
+assets/trabalhos/nava-showcase/nava-19-p065.webp
+assets/trabalhos/nava-showcase/nava-19-p066.webp
+assets/trabalhos/nava-showcase/nava-19-p067.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-avelon-marketing_posts-novembro_01.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-avelon-marketing_posts-novembro_02.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-avelon-marketing_posts-novembro_03.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-avelon-marketing_posts-novembro_04.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-avelon-marketing_posts-novembro_05.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-odisseia.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-posts-setembro_01.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-posts-setembro_02.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-posts-setembro_03.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-posts-setembro_04.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-posts-setembro_05.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-posts-setembro_06.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-posts-setembro_07.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-posts-setembro_08.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-posts-setembro_09.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-posts-setembro_10.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-posts-setembro_11.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-posts-setembro_12.webp
+assets/trabalhos/social-media/social-media-avelon-marketing-posts-setembro_13.webp
+assets/trabalhos/social-media/social-media-avelon-med-avelon-med_posts-novembro_01.webp
+assets/trabalhos/social-media/social-media-avelon-med-avelon-med_posts-novembro_02.webp
+assets/trabalhos/social-media/social-media-avelon-med-avelon-med_posts-novembro_03.webp
+assets/trabalhos/social-media/social-media-avelon-med-avelon-med_posts-novembro_04.webp
+assets/trabalhos/social-media/social-media-avelon-med-avelon-med_posts-novembro_05.webp
+assets/trabalhos/social-media/social-media-avelon-med-avelon-med_posts-novembro_06.webp
+assets/trabalhos/social-media/social-media-avelon-med-destaca-se.webp
+assets/trabalhos/social-media/social-media-avelon-med-post-xadrez_03.webp
+assets/trabalhos/social-media/social-media-dr-thales-carrosseis-1-carrossel-diagnostico-precoce_01.webp
+assets/trabalhos/social-media/social-media-dr-thales-carrosseis-1-carrossel-diagnostico-precoce_02.webp
+assets/trabalhos/social-media/social-media-dr-thales-carrosseis-1-carrossel-diagnostico-precoce_03.webp
+assets/trabalhos/social-media/social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_01.webp
+assets/trabalhos/social-media/social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_02.webp
+assets/trabalhos/social-media/social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_03.webp
+assets/trabalhos/social-media/social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_04.webp
+assets/trabalhos/social-media/social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_05.webp
+assets/trabalhos/social-media/social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_06.webp
+assets/trabalhos/social-media/social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_07.webp
+assets/trabalhos/social-media/social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_08.webp
+assets/trabalhos/social-media/social-media-dr-thales-carrosseis-2-primeiro-carrossel-dr-thales_09.webp
+assets/trabalhos/social-media/social-media-dr-thales-posts-post-19-cancer-de-mama.webp
+assets/trabalhos/social-media/social-media-dr-thales-posts-post-copa.webp
+assets/trabalhos/social-media/social-media-dr-thales-posts-post-dia-dos-avos.webp
+assets/trabalhos/social-media/social-media-dr-thales-posts-post-dia-dos-pais.webp
+assets/trabalhos/social-media/social-media-dr-thales-posts-post-dia-mundial-da-sepse.webp
+assets/trabalhos/social-media/social-media-dr-thales-posts-post-mito-verdade-mama.webp
+assets/trabalhos/social-media/social-media-dr-thales-posts-post-noticia.webp
+assets/trabalhos/social-media/social-media-dr-thales-posts-post-seguranca-do-paciente.webp
+assets/trabalhos/social-media/social-media-dr-thales-stories-story-centro-cuidar-texto-completo-v1.webp
+assets/trabalhos/social-media/social-media-dr-thales-stories-story-centro-cuidar-texto-completo-v2.webp
+assets/trabalhos/social-media/social-media-dr-thales-stories-story-dia-de-funcionamento-v32.webp
+assets/trabalhos/social-media/social-media-dr-thales-stories-story-duvida-de-paciente.webp
+assets/trabalhos/social-media/social-media-dr-thales-stories-story-julho-verde.webp
+assets/trabalhos/social-media/social-media-dr-thales-stories-story-liv-coworking-texto-completo-v1.webp
+assets/trabalhos/social-media/social-media-dr-thales-stories-story-oncologia.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_novembro_01.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_novembro_02.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_novembro_03.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_novembro_04.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_novembro_05.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_novembro_06.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_novembro_07.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_novembro_08.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_novembro_09.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_novembro_10.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_outubro_01.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_outubro_02.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_outubro_03.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_outubro_04.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_outubro_05.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_outubro_06.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_outubro_07.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-posts-viking-sorvetes_outubro_08.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-stories-story-cardapio-picoles.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-stories-story-cardapio-sorvetes.webp
+assets/trabalhos/social-media/social-media-sorvetes-viking-stories-story-estamos-no-ifood.webp
